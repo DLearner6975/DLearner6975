@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" viewBox="0 0 1000 228" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Doran Yilla</title>
+  <desc id="desc">Full-stack software engineer with 10+ years building production web apps for enterprise and public-sector clients, including the U.S. Geological Survey.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#121722"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#e0b15a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e0b15a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e0b15a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0b15a" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#e0b15a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="228" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="228" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="998" height="226" rx="15" fill="none" stroke="#e0b15a" stroke-opacity="0.28"/>
+  <text x="500" y="46" text-anchor="middle" fill="#e0b15a" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3.2">HELLO</text>
+  <text x="500" y="92" text-anchor="middle" fill="#f4efe6" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Hi, I'm Doran</text>
+  <rect x="390" y="108" width="220" height="1.5" fill="url(#rule)"/>
+  <text x="500" y="142" text-anchor="middle" fill="#d8d0c4" font-family="Arial, Helvetica, sans-serif" font-size="16">Full-stack engineer with 10+ years building production web apps</text>
+  <text x="500" y="166" text-anchor="middle" fill="#d8d0c4" font-family="Arial, Helvetica, sans-serif" font-size="16">for enterprise and public-sector clients, including the U.S. Geological Survey.</text>
+  <text x="500" y="200" text-anchor="middle" fill="#9aa3b2" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="0.4">React  ·  Next.js  ·  TypeScript  ·  Node.js  ·  ASP.NET Core  ·  Azure  ·  AWS</text>
+</svg>
