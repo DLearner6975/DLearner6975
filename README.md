@@ -47,27 +47,10 @@ Vanilla TypeScript SPA paired with an ASP.NET Core 8 API and OpenAPI-generated T
 
 <div align="center">
 
-<h4>Frontend</h4>
-
-<img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&amp;logo=typescript&amp;logoColor=00d9ff" alt="TypeScript" /> <img src="https://img.shields.io/badge/React_19-0d1117?style=flat-square&amp;logo=react&amp;logoColor=00d9ff" alt="React 19" /> <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&amp;logo=nextdotjs&amp;logoColor=00d9ff" alt="Next.js" />
-
-Next.js App Router · TanStack Query / Form / Router / Start · Tailwind CSS · shadcn/ui
-
-<h4>Backend &amp; APIs</h4>
-
-<img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&amp;logo=nodedotjs&amp;logoColor=00d9ff" alt="Node.js" /> <img src="https://img.shields.io/badge/ASP.NET_Core_8%2F9-0d1117?style=flat-square&amp;logo=dotnet&amp;logoColor=00d9ff" alt="ASP.NET Core" />
-
-Express · C# · Clean Architecture · CQRS / MediatR · SignalR
-
-<h4>Data &amp; Cloud</h4>
-
-<img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&amp;logo=postgresql&amp;logoColor=00d9ff" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Azure-0d1117?style=flat-square" alt="Azure" /> <img src="https://img.shields.io/badge/AWS-0d1117?style=flat-square" alt="AWS" />
-
-Neon · SQL Server · Drizzle ORM · Entity Framework · S3 / Lambda / CloudFront / ECS · Esri ArcGIS
-
-<h4>Tooling</h4>
-
-Vite · pnpm · Bun · Vercel · Netlify · Git
+<img width="400" src="./assets/stack-frontend.svg" alt="Frontend: TypeScript, React 19, Next.js App Router, TanStack Query / Form / Router / Start, Tailwind CSS, shadcn/ui" />
+<img width="400" src="./assets/stack-backend.svg" alt="Backend and APIs: Node.js, Express, ASP.NET Core 8/9, C#, Clean Architecture, CQRS / MediatR, SignalR" />
+<img width="400" src="./assets/stack-data-cloud.svg" alt="Data and Cloud: PostgreSQL on Neon, SQL Server, Drizzle ORM, Entity Framework, Azure, AWS S3 / Lambda / CloudFront / ECS, Esri ArcGIS" />
+<img width="400" src="./assets/stack-tooling.svg" alt="Tooling: Vite, pnpm, Bun, Vercel, Netlify, Git" />
 
 </div>
 
