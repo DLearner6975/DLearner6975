@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=210&amp;color=0:0d1117,100:00d9ff&amp;text=Doran%20Yilla&amp;fontSize=52&amp;fontColor=c9d1d9&amp;fontAlignY=38&amp;desc=Senior%20Full-Stack%20%26%20Frontend%20Software%20Engineer&amp;descSize=17&amp;descAlignY=60&amp;animation=fadeIn" alt="Doran Yilla — Senior Full-Stack &amp; Frontend Software Engineer" />
+<img width="100%" src="./assets/profile-header.svg" alt="Doran Yilla — Senior Full-Stack &amp; Frontend Software Engineer" />
 
 <img width="650" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Type-Safe+Apps+%26+Scalable+APIs;Offline-First+PWAs+%E2%80%A2+Cloud+%26+GIS;React+19+%E2%80%A2+Next.js+%E2%80%A2+ASP.NET+Core" alt="Type-safe apps and scalable APIs · Offline-first PWAs · Cloud and GIS" />
 
@@ -109,6 +109,6 @@ Vite · pnpm · Bun · Vercel · Netlify · Git
 <a href="https://www.linkedin.com/in/doran-y-18771a39/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:doranyilla@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=00d9ff" alt="Email" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=95&amp;color=0:00d9ff,100:0d1117" alt="" />
+<img width="100%" src="./assets/profile-footer.svg" alt="" />
 
 </div>
