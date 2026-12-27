@@ -51,7 +51,7 @@ TanStack Start · React 19 · TypeScript · Tailwind CSS · shadcn/ui · Netlify
 
 ## Experience
 
-![Current freelance work: high-performance, type-safe web apps, scalable APIs, and offline-first experiences.](./assets/experience-freelance.svg)![Dynamo Technologies: PWAs, scalable APIs, and offline-first experiences. Government client: USGS.](./assets/experience-dynamo.svg)![On3: web and mobile platforms.](./assets/experience-on3.svg)![Eduphoria: ed-tech systems.](./assets/experience-eduphoria.svg)
+![Current freelance work: high-performance, type-safe web apps, scalable APIs, offline-first experiences, and GIS solutions.](./assets/experience-freelance.svg)![Dynamo Technologies: PWAs, scalable APIs, and offline-first experiences. Government client: USGS.](./assets/experience-dynamo.svg)![on3 | Rivals: sports media and data for college and high school recruiting, NIL, and fan communities.](./assets/experience-on3.svg)![Eduphoria: ed-tech systems.](./assets/experience-eduphoria.svg)![City of Houston: Angular frontend for municipal applications modernized from ASP.NET Web Forms to ASP.NET MVC.](./assets/experience-houston.svg)
 
 ---
 
