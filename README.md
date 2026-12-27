@@ -58,9 +58,14 @@ Vanilla TypeScript SPA paired with an ASP.NET Core 8 API and OpenAPI-generated T
 
 ## Experience
 
-**Dynamo Technologies** — Full-stack cloud and GIS solutions for government clients, including **USGS**.  
-**On3** — Web and mobile platforms.  
-**Eduphoria** — Ed-tech systems.
+<div align="center">
+
+<img width="400" src="./assets/experience-freelance.svg" alt="Current freelance work: high-performance, type-safe web apps, scalable APIs, and offline-first experiences." />
+<img width="400" src="./assets/experience-dynamo.svg" alt="Dynamo Technologies: full-stack cloud and GIS solutions for government clients, including USGS." />
+<img width="400" src="./assets/experience-on3.svg" alt="On3: web and mobile platforms." />
+<img width="400" src="./assets/experience-eduphoria.svg" alt="Eduphoria: ed-tech systems." />
+
+</div>
 
 ---
 
