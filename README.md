@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=210&amp;color=0:0d1117,100:00d9ff&amp;text=Doran%20Yilla&amp;fontSize=52&amp;fontColor=c9d1d9&amp;fontAlignY=38&amp;desc=Senior%20Full-Stack%20%26%20Frontend%20Software%20Engineer&amp;descSize=17&amp;descAlignY=60&amp;animation=fadeIn" alt="Doran Yilla — Senior Full-Stack &amp; Frontend Software Engineer" />
 
-<img width="650" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Type-Safe+Apps+%26+Scalable+APIs;Offline-First+PWAs+%E2%80%A2+Cloud+%26+GIS;React+19+%E2%80%A2+Next.js+%E2%80%A2+ASP.NET+Core" alt="Type-safe apps and scalable APIs · Offline-first PWAs · Cloud and GIS" />
+<img width="650" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=19&amp;duration=2800&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+Type-Safe+Apps+%26+Scalable+APIs;Offline-First+PWAs+%E2%80%A2+Cloud+%26+GIS;React+19+%E2%80%A2+Next.js+%E2%80%A2+ASP.NET+Core" alt="Type-safe apps and scalable APIs · Offline-first PWAs · Cloud and GIS" />
 
 **High-performance web apps. Scalable APIs. Offline-first experiences.**
 
@@ -51,23 +51,23 @@ Vanilla TypeScript SPA paired with an ASP.NET Core 8 API and OpenAPI-generated T
 
 <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&amp;logo=typescript&amp;logoColor=00d9ff" alt="TypeScript" /> <img src="https://img.shields.io/badge/React_19-0d1117?style=flat-square&amp;logo=react&amp;logoColor=00d9ff" alt="React 19" /> <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&amp;logo=nextdotjs&amp;logoColor=00d9ff" alt="Next.js" />
 
-Next.js App Router · TanStack Query / Form / Router / Start · Tailwind CSS · shadcn/ui |
+Next.js App Router · TanStack Query / Form / Router / Start · Tailwind CSS · shadcn/ui
 
 <h4>Backend &amp; APIs</h4>
 
 <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&amp;logo=nodedotjs&amp;logoColor=00d9ff" alt="Node.js" /> <img src="https://img.shields.io/badge/ASP.NET_Core_8%2F9-0d1117?style=flat-square&amp;logo=dotnet&amp;logoColor=00d9ff" alt="ASP.NET Core" />
 
-Express · C# · Clean Architecture · CQRS / MediatR · SignalR |
+Express · C# · Clean Architecture · CQRS / MediatR · SignalR
 
 <h4>Data &amp; Cloud</h4>
 
 <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&amp;logo=postgresql&amp;logoColor=00d9ff" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Azure-0d1117?style=flat-square" alt="Azure" /> <img src="https://img.shields.io/badge/AWS-0d1117?style=flat-square" alt="AWS" />
 
-Neon · SQL Server · Drizzle ORM · Entity Framework · S3 / Lambda / CloudFront / ECS · Esri ArcGIS |
+Neon · SQL Server · Drizzle ORM · Entity Framework · S3 / Lambda / CloudFront / ECS · Esri ArcGIS
 
 <h4>Tooling</h4>
 
-Vite · pnpm · Bun · Vercel · Netlify · Git |
+Vite · pnpm · Bun · Vercel · Netlify · Git
 
 </div>
 
