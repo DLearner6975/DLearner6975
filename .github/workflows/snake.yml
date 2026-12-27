@@ -26,8 +26,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/github-snake.svg?palette=github-light&color_snake=%23b86a1e&color_dots=%23ebedf0,%23f0d2a8,%23e0a85a,%23c4782a,%238a4e16
-            assets/github-snake-dark.svg?palette=github-dark&color_snake=%23e0b15a&color_dots=%23161b22,%233d3424,%236b5428,%23a67c32,%23e0b15a
+            assets/github-snake.svg?palette=github-light&color_snake=%230089a8&color_dots=%23ebedf0,%23c8f4ff,%2382e7fa,%2300bddf,%230089a8
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=%2300d9ff&color_dots=%23161b22,%230d3944,%230e6576,%2300a7c4,%2300d9ff
 
       - name: Commit updated snake SVGs
         uses: stefanzweifel/git-auto-commit-action@v5
