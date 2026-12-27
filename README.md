@@ -68,8 +68,10 @@ Vanilla TypeScript SPA paired with an ASP.NET Core 8 API and OpenAPI-generated T
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DLearner6975&amp;show_icons=true&amp;bg_color=00000000&amp;title_color=00d9ff&amp;icon_color=00d9ff&amp;text_color=8b949e&amp;border_color=30363d" alt="Doran's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DLearner6975&amp;layout=compact&amp;bg_color=00000000&amp;title_color=00d9ff&amp;text_color=8b949e&amp;border_color=30363d" alt="Most-used languages in public repositories" />
+<a href="https://github.com/DLearner6975?tab=repositories"><img width="400" src="./assets/activity-overview.svg" alt="GitHub overview: 38 public repositories, 19 original repositories, 6 followers; member since 2017. Snapshot 27 December 2026." /></a>
+<a href="https://github.com/DLearner6975?tab=repositories"><img width="400" src="./assets/activity-languages.svg" alt="Primary languages across 16 public non-fork repositories: TypeScript 10, C# 3, JavaScript 2, CSS 1. Snapshot 27 December 2026." /></a>
+
+<sub>Public-data snapshot · 27 Dec 2026 · Language counts reflect each repository's primary language, not code volume. Click either card for current repositories.</sub>
 
 <br /><br />
 
